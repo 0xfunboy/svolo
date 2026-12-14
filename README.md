@@ -5,7 +5,9 @@
 
 [Italian documentation](docs/it/index.md) · [Public repository](https://github.com/0xfunboy/svolo)
 
-Svolo combines interactive browsing, agent activities, project files, and remote hosts into the same application. Control can pass from the agent to the user without opening a second copy of the page. The Go core manages tools, authorizations, and services; the Electron/React desktop provides tabs, chat, and workflows.
+Svolo lets you and an agent work in the same browser tab. When a form needs your input, take control, complete that step and let the agent continue on the page you just reviewed. Your project files, chat and remote hosts stay in the same workspace.
+
+The [Go core](docs/ARCHITECTURE.md) manages sessions, tools and approvals. The Electron desktop connects the browser to a React interface. You can also run the core with its local console or deploy the separate Linux web gateway.
 
 ![Visual presentation of Svolo](brand/product-hero.webp)
 *Approved product illustration: represents visual direction, not a screenshot of a running build.*
@@ -45,6 +47,8 @@ Open `http://127.0.0.1:7331`. The process prints the path to the `auth.token` fi
 For Windows, macOS, desktop, and native dependencies: [first run](docs/GETTING_STARTED.md).
 
 ## Starting the desktop
+
+Run this block from the repository root in a separate terminal. The previous build instructions leave the shell inside `core/`.
 
 ```bash
 cd desktop
